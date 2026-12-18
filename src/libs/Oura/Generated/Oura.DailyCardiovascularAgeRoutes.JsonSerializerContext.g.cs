@@ -27,12 +27,14 @@ namespace Oura
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Oura.PublicDailyCardiovascularAge>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Oura.PublicDailyCardiovascularAge))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(int))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Oura.PublicCardiovascularAgeVersion), TypeInfoPropertyName = "PublicCardiovascularAgeVersion2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Oura.AnyOf<string, int?>>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Oura.AnyOf<string, int?>), TypeInfoPropertyName = "AnyOfStringInt322")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Oura.AnyOf<global::Oura.MultiDocumentResponsePublicDailyCardiovascularAge, global::Oura.MultiDocumentResponseDict>), TypeInfoPropertyName = "AnyOfMultiDocumentResponsePublicDailyCardiovascularAgeMultiDocumentResponseDict2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(double?))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.DateTime?))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(int?))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Oura.PublicCardiovascularAgeVersion?), TypeInfoPropertyName = "NullablePublicCardiovascularAgeVersion2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Oura.AnyOf<string, int?>?), TypeInfoPropertyName = "NullableAnyOfStringInt322")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Oura.AnyOf<global::Oura.MultiDocumentResponsePublicDailyCardiovascularAge, global::Oura.MultiDocumentResponseDict>?), TypeInfoPropertyName = "NullableAnyOfMultiDocumentResponsePublicDailyCardiovascularAgeMultiDocumentResponseDict2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Oura.ValidationError>))]
@@ -89,6 +91,7 @@ namespace Oura
             options.Converters.Add(new global::Oura.JsonConverters.AnyOfJsonConverter<global::Oura.MultiDocumentResponsePublicDailyCardiovascularAge, global::Oura.MultiDocumentResponseDict>());
             options.Converters.Add(new global::Oura.JsonConverters.AnyOfJsonConverter<global::Oura.MultiDocumentResponsePublicDailyCardiovascularAge, global::Oura.MultiDocumentResponseDict>());
             options.Converters.Add(new global::Oura.JsonConverters.UnixTimestampJsonConverter());
+            options.Converters.Add(new LazyEnumJsonConverterFactory());
         }
 
         private static global::System.Text.Json.JsonSerializerOptions CreateDefaultOptions()
@@ -101,6 +104,34 @@ namespace Oura
             AddConverters(options);
 
             return options;
+        }
+
+
+        private sealed class LazyEnumJsonConverterFactory : global::System.Text.Json.Serialization.JsonConverterFactory
+        {
+            public override bool CanConvert(global::System.Type typeToConvert)
+            {
+                return
+                    typeToConvert == typeof(global::Oura.PublicCardiovascularAgeVersion)
+
+                    || typeToConvert == typeof(global::Oura.PublicCardiovascularAgeVersion?);
+            }
+
+            public override global::System.Text.Json.Serialization.JsonConverter CreateConverter(
+                global::System.Type typeToConvert,
+                global::System.Text.Json.JsonSerializerOptions options)
+            {
+                if (typeToConvert == typeof(global::Oura.PublicCardiovascularAgeVersion))
+                {
+                    return new global::Oura.JsonConverters.PublicCardiovascularAgeVersionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Oura.PublicCardiovascularAgeVersion?))
+                {
+                    return new global::Oura.JsonConverters.PublicCardiovascularAgeVersionNullableJsonConverter();
+                }
+                throw new global::System.NotSupportedException($"No generated enum converter is registered for '{typeToConvert}'.");
+            }
         }
 
         private sealed class LazyChunkResolver : global::System.Text.Json.Serialization.Metadata.IJsonTypeInfoResolver

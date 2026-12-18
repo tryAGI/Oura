@@ -302,223 +302,227 @@ namespace Oura
         /// <summary>
         ///
         /// </summary>
-        public global::Oura.PublicSample? Type66 { get; set; }
+        public global::Oura.PublicCardiovascularAgeVersion? Type66 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Oura.PublicReadinessContributors? Type67 { get; set; }
+        public global::Oura.PublicSample? Type67 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Oura.PublicSleepContributors? Type68 { get; set; }
+        public global::Oura.PublicReadinessContributors? Type68 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Oura.PublicSpo2AggregatedValues? Type69 { get; set; }
+        public global::Oura.PublicSleepContributors? Type69 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Oura.PublicDailyStressSummary? Type70 { get; set; }
+        public global::Oura.PublicSpo2AggregatedValues? Type70 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Oura.PublicHeartRateRow? Type71 { get; set; }
+        public global::Oura.PublicDailyStressSummary? Type71 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public long? Type72 { get; set; }
+        public global::Oura.PublicHeartRateRow? Type72 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Oura.PublicHeartRateSource? Type73 { get; set; }
+        public long? Type73 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public bool? Type74 { get; set; }
+        public global::Oura.PublicHeartRateSource? Type74 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Oura.PublicReadiness? Type75 { get; set; }
+        public bool? Type75 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Oura.PublicSleepAlgorithmVersion? Type76 { get; set; }
+        public global::Oura.PublicReadiness? Type76 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Oura.PublicSleepAnalysisReason? Type77 { get; set; }
+        public global::Oura.PublicSleepAlgorithmVersion? Type77 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Oura.PublicSleepType? Type78 { get; set; }
+        public global::Oura.PublicSleepAnalysisReason? Type78 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Oura.PublicMomentMood? Type79 { get; set; }
+        public global::Oura.PublicSleepType? Type79 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Oura.PublicMomentType? Type80 { get; set; }
+        public global::Oura.PublicMomentMood? Type80 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Oura.PublicRestModeEpisode? Type81 { get; set; }
+        public global::Oura.PublicMomentType? Type81 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<string>? Type82 { get; set; }
+        public global::Oura.PublicRestModeEpisode? Type82 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Oura.PublicRestModeEpisode>? Type83 { get; set; }
+        public global::System.Collections.Generic.IList<string>? Type83 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Oura.PublicRingBatteryLevelRow? Type84 { get; set; }
+        public global::System.Collections.Generic.IList<global::Oura.PublicRestModeEpisode>? Type84 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Oura.PublicRingColor? Type85 { get; set; }
+        public global::Oura.PublicRingBatteryLevelRow? Type85 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Oura.PublicRingDesign? Type86 { get; set; }
+        public global::Oura.PublicRingColor? Type86 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Oura.PublicRingHardwareType? Type87 { get; set; }
+        public global::Oura.PublicRingDesign? Type87 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Oura.PublicSleepTimeWindow? Type88 { get; set; }
+        public global::Oura.PublicRingHardwareType? Type88 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Oura.PublicSleepTimeRecommendation? Type89 { get; set; }
+        public global::Oura.PublicSleepTimeWindow? Type89 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Oura.PublicSleepTimeStatus? Type90 { get; set; }
+        public global::Oura.PublicSleepTimeRecommendation? Type90 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Oura.PublicWorkoutIntensity? Type91 { get; set; }
+        public global::Oura.PublicSleepTimeStatus? Type91 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Oura.PublicWorkoutSource? Type92 { get; set; }
+        public global::Oura.PublicWorkoutIntensity? Type92 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Oura.TimeSeriesResponseDict? Type93 { get; set; }
+        public global::Oura.PublicWorkoutSource? Type93 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Oura.TimeSeriesResponsePublicHeartRateRow? Type94 { get; set; }
+        public global::Oura.TimeSeriesResponseDict? Type94 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Oura.PublicHeartRateRow>? Type95 { get; set; }
+        public global::Oura.TimeSeriesResponsePublicHeartRateRow? Type95 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Oura.TimeSeriesResponsePublicRingBatteryLevelRow? Type96 { get; set; }
+        public global::System.Collections.Generic.IList<global::Oura.PublicHeartRateRow>? Type96 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Oura.PublicRingBatteryLevelRow>? Type97 { get; set; }
+        public global::Oura.TimeSeriesResponsePublicRingBatteryLevelRow? Type97 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Oura.UpdateWebhookSubscriptionRequest? Type98 { get; set; }
+        public global::System.Collections.Generic.IList<global::Oura.PublicRingBatteryLevelRow>? Type98 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Oura.AnyOf<string, int?>>? Type99 { get; set; }
+        public global::Oura.UpdateWebhookSubscriptionRequest? Type99 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Oura.AnyOf<string, int?>? Type100 { get; set; }
+        public global::System.Collections.Generic.IList<global::Oura.AnyOf<string, int?>>? Type100 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Oura.WebhookSubscriptionModel? Type101 { get; set; }
+        public global::Oura.AnyOf<string, int?>? Type101 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Oura.AnyOf<global::Oura.MultiDocumentResponsePublicDailyActivity, global::Oura.MultiDocumentResponseDict>? Type102 { get; set; }
+        public global::Oura.WebhookSubscriptionModel? Type102 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Oura.AnyOf<global::Oura.MultiDocumentResponsePublicDailyCardiovascularAge, global::Oura.MultiDocumentResponseDict>? Type103 { get; set; }
+        public global::Oura.AnyOf<global::Oura.MultiDocumentResponsePublicDailyActivity, global::Oura.MultiDocumentResponseDict>? Type103 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Oura.AnyOf<global::Oura.MultiDocumentResponsePublicDailyReadiness, global::Oura.MultiDocumentResponseDict>? Type104 { get; set; }
+        public global::Oura.AnyOf<global::Oura.MultiDocumentResponsePublicDailyCardiovascularAge, global::Oura.MultiDocumentResponseDict>? Type104 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Oura.AnyOf<global::Oura.MultiDocumentResponseDailyResilienceModel, global::Oura.MultiDocumentResponseDict>? Type105 { get; set; }
+        public global::Oura.AnyOf<global::Oura.MultiDocumentResponsePublicDailyReadiness, global::Oura.MultiDocumentResponseDict>? Type105 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Oura.AnyOf<global::Oura.MultiDocumentResponsePublicDailySleep, global::Oura.MultiDocumentResponseDict>? Type106 { get; set; }
+        public global::Oura.AnyOf<global::Oura.MultiDocumentResponseDailyResilienceModel, global::Oura.MultiDocumentResponseDict>? Type106 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Oura.AnyOf<global::Oura.MultiDocumentResponsePublicDailySpO2, global::Oura.MultiDocumentResponseDict>? Type107 { get; set; }
+        public global::Oura.AnyOf<global::Oura.MultiDocumentResponsePublicDailySleep, global::Oura.MultiDocumentResponseDict>? Type107 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Oura.AnyOf<global::Oura.MultiDocumentResponsePublicDailyStress, global::Oura.MultiDocumentResponseDict>? Type108 { get; set; }
+        public global::Oura.AnyOf<global::Oura.MultiDocumentResponsePublicDailySpO2, global::Oura.MultiDocumentResponseDict>? Type108 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Oura.AnyOf<global::Oura.MultiDocumentResponseEnhancedTagModel, global::Oura.MultiDocumentResponseDict>? Type109 { get; set; }
+        public global::Oura.AnyOf<global::Oura.MultiDocumentResponsePublicDailyStress, global::Oura.MultiDocumentResponseDict>? Type109 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Oura.AnyOf<global::Oura.TimeSeriesResponsePublicHeartRateRow, global::Oura.TimeSeriesResponseDict>? Type110 { get; set; }
+        public global::Oura.AnyOf<global::Oura.MultiDocumentResponseEnhancedTagModel, global::Oura.MultiDocumentResponseDict>? Type110 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Oura.AnyOf<global::Oura.MultiDocumentResponsePublicRestModePeriod, global::Oura.MultiDocumentResponseDict>? Type111 { get; set; }
+        public global::Oura.AnyOf<global::Oura.TimeSeriesResponsePublicHeartRateRow, global::Oura.TimeSeriesResponseDict>? Type111 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Oura.AnyOf<global::Oura.TimeSeriesResponsePublicRingBatteryLevelRow, global::Oura.TimeSeriesResponseDict>? Type112 { get; set; }
+        public global::Oura.AnyOf<global::Oura.MultiDocumentResponsePublicRestModePeriod, global::Oura.MultiDocumentResponseDict>? Type112 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Oura.AnyOf<global::Oura.MultiDocumentResponsePublicRingConfiguration, global::Oura.MultiDocumentResponseDict>? Type113 { get; set; }
+        public global::Oura.AnyOf<global::Oura.TimeSeriesResponsePublicRingBatteryLevelRow, global::Oura.TimeSeriesResponseDict>? Type113 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Oura.AnyOf<global::Oura.MultiDocumentResponsePublicSession, global::Oura.MultiDocumentResponseDict>? Type114 { get; set; }
+        public global::Oura.AnyOf<global::Oura.MultiDocumentResponsePublicRingConfiguration, global::Oura.MultiDocumentResponseDict>? Type114 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Oura.AnyOf<global::Oura.MultiDocumentResponsePublicModifiedSleepModel, global::Oura.MultiDocumentResponseDict>? Type115 { get; set; }
+        public global::Oura.AnyOf<global::Oura.MultiDocumentResponsePublicSession, global::Oura.MultiDocumentResponseDict>? Type115 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Oura.AnyOf<global::Oura.MultiDocumentResponsePublicSleepTime, global::Oura.MultiDocumentResponseDict>? Type116 { get; set; }
+        public global::Oura.AnyOf<global::Oura.MultiDocumentResponsePublicModifiedSleepModel, global::Oura.MultiDocumentResponseDict>? Type116 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Oura.AnyOf<global::Oura.MultiDocumentResponseTagModel, global::Oura.MultiDocumentResponseDict>? Type117 { get; set; }
+        public global::Oura.AnyOf<global::Oura.MultiDocumentResponsePublicSleepTime, global::Oura.MultiDocumentResponseDict>? Type117 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Oura.AnyOf<global::Oura.MultiDocumentResponsePublicVO2Max, global::Oura.MultiDocumentResponseDict>? Type118 { get; set; }
+        public global::Oura.AnyOf<global::Oura.MultiDocumentResponseTagModel, global::Oura.MultiDocumentResponseDict>? Type118 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Oura.AnyOf<global::Oura.MultiDocumentResponsePublicWorkout, global::Oura.MultiDocumentResponseDict>? Type119 { get; set; }
+        public global::Oura.AnyOf<global::Oura.MultiDocumentResponsePublicVO2Max, global::Oura.MultiDocumentResponseDict>? Type119 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Oura.WebhookSubscriptionModel>? Type120 { get; set; }
+        public global::Oura.AnyOf<global::Oura.MultiDocumentResponsePublicWorkout, global::Oura.MultiDocumentResponseDict>? Type120 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.IList<global::Oura.WebhookSubscriptionModel>? Type121 { get; set; }
 
         /// <summary>
         ///
