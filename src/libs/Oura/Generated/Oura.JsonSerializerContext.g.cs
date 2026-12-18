@@ -19,6 +19,10 @@ namespace Oura
 
             typeof(global::Oura.JsonConverters.LongTermResilienceLevelNullableJsonConverter),
 
+            typeof(global::Oura.JsonConverters.PublicCardiovascularAgeVersionJsonConverter),
+
+            typeof(global::Oura.JsonConverters.PublicCardiovascularAgeVersionNullableJsonConverter),
+
             typeof(global::Oura.JsonConverters.PublicDailyStressSummaryJsonConverter),
 
             typeof(global::Oura.JsonConverters.PublicDailyStressSummaryNullableJsonConverter),
@@ -225,6 +229,7 @@ namespace Oura
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Oura.PersonalInfoResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(int))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Oura.PublicActivityContributors))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Oura.PublicCardiovascularAgeVersion), TypeInfoPropertyName = "PublicCardiovascularAgeVersion2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Oura.PublicSample))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Oura.PublicReadinessContributors))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Oura.PublicSleepContributors))]

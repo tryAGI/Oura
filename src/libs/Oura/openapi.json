@@ -8640,6 +8640,15 @@
         "title": "PublicActivityContributors",
         "description": "Object defining activity score contributors."
       },
+      "PublicCardiovascularAgeVersion": {
+        "type": "string",
+        "enum": [
+          "v1",
+          "v2"
+        ],
+        "title": "PublicCardiovascularAgeVersion",
+        "description": "Version of the cardiovascular age algorithm that produced a value."
+      },
       "PublicDailyActivity": {
         "properties": {
           "id": {
@@ -8832,6 +8841,16 @@
             "title": "",
             "description": "Predicted vascular age in range [18, 100].",
             "type": "integer",
+            "nullable": true
+          },
+          "version": {
+            "title": "",
+            "description": "Algorithm version of this value.",
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/PublicCardiovascularAgeVersion"
+              }
+            ],
             "nullable": true
           }
         },

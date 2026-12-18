@@ -35,6 +35,13 @@ namespace Oura
         public int? VascularAge { get; set; }
 
         /// <summary>
+        /// Algorithm version of this value.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("version")]
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Oura.JsonConverters.PublicCardiovascularAgeVersionJsonConverter))]
+        public global::Oura.PublicCardiovascularAgeVersion? Version { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -53,6 +60,9 @@ namespace Oura
         /// <param name="vascularAge">
         /// Predicted vascular age in range [18, 100].
         /// </param>
+        /// <param name="version">
+        /// Algorithm version of this value.
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
@@ -60,12 +70,14 @@ namespace Oura
             string id,
             string day,
             double? pulseWaveVelocity,
-            int? vascularAge)
+            int? vascularAge,
+            global::Oura.PublicCardiovascularAgeVersion? version)
         {
             this.Id = id ?? throw new global::System.ArgumentNullException(nameof(id));
             this.Day = day ?? throw new global::System.ArgumentNullException(nameof(day));
             this.PulseWaveVelocity = pulseWaveVelocity;
             this.VascularAge = vascularAge;
+            this.Version = version;
         }
 
         /// <summary>
